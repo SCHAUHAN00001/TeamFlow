@@ -2,7 +2,7 @@ import axios from "axios"
 
 const API = axios.create({
   baseURL:
-    "server-production-fcee.up.railway.app",
+    "https://server-production-fcee.up.railway.app/api",
 })
 
 API.interceptors.request.use(
